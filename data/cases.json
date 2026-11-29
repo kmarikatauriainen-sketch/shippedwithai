@@ -1,5 +1,35 @@
 [
   {
+    "slug": "geosports",
+    "name": "GeoSports",
+    "built": "Daily web-based sports geography guessing game: 5 questions per day, click the globe to guess the location from sports-related clues. Includes spin-offs like GeoHistory and GeoFooty.",
+    "results": "Self-reported ~$40,000/month (mostly programmatic ads ~$30-35k + ~1,800 Pro subscribers) within 3 months of launch, ~700k monthly active users and 53% organic share rate (Starter Story interview Sep 27, 2026; Stripe and ad dashboards shown).",
+    "tools": ["claude"],
+    "category": "games",
+    "date": "2026-09-27",
+    "sourceUrl": "https://www.starterstory.com/stories/i-built-this-website-in-8-hours-with-claude-now-it-makes-40k-month",
+    "sourceName": "Starter Story",
+    "productUrl": "https://geosports.app/",
+    "steal": "Non-technical founder built the first playable version in about 8 hours with Claude over a weekend. Zero marketing spend. Growth driven by a designed-in 53% share rate and word-of-mouth (own audience only ~2% of traffic). Hybrid monetization of ads plus low-price Pro.",
+    "builder": "Frank Michael Smith",
+    "timeToBuild": "~8 hours with Claude"
+  },
+  {
+    "slug": "snag",
+    "name": "Snag",
+    "built": "iOS app that helps people find free items near them, with search, filters and favorites. Sold via weekly, monthly, yearly or one-time subscriptions.",
+    "results": "Around $30,000 MRR, over $80,000 total proceeds, 9,000+ conversions and 100k+ users in about 4 months; Superwall dashboard shown in Starter Story interview (May 31, 2026).",
+    "tools": ["claude-code", "cursor"],
+    "category": "consumer",
+    "date": "2026-05-31",
+    "sourceUrl": "https://www.starterstory.com/snag",
+    "sourceName": "Starter Story",
+    "productUrl": "https://snagapp.com/",
+    "steal": "Ship functional mobile MVPs in 4-5 hours: start with a marketing hook, wireframe in Figma, feed designs to Claude Code Max inside Cursor. Validate ideas via Sensor Tower. Scale with UGC creator videos turned into Meta ads. 20-year-old shipped 45 apps before focusing on this one.",
+    "builder": "Benjamin Chen",
+    "timeToBuild": "4-5 hours for MVP, ~4 months to $30k MRR"
+  },
+  {
     "slug": "laper",
     "name": "Laper",
     "built": "AI screenwriting OS for screenwriters, directors and storyboard artists: formats scripts to industry standard, maps story structure, builds cast/location/scene lists, with AI agents that help without writing for you.",
