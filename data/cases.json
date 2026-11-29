@@ -1,5 +1,20 @@
 [
   {
+    "slug": "laper",
+    "name": "Laper",
+    "built": "AI screenwriting OS for screenwriters, directors and storyboard artists: formats scripts to industry standard, maps story structure, builds cast/location/scene lists, with AI agents that help without writing for you.",
+    "results": "Verified ~$48,000 MRR from ~1,500 active subscriptions, ~$50,800 last 30 days and ~$243,000 all-time, Stripe-verified (TrustMRR, updated Nov 28, 2026).",
+    "tools": ["claude-code", "codex"],
+    "category": "content-creation",
+    "date": "2026-11-28",
+    "sourceUrl": "https://trustmrr.com/startup/laper",
+    "sourceName": "TrustMRR",
+    "productUrl": "https://laper.ai",
+    "steal": "Go painfully vertical: one profession (screenwriters), one workflow. Ship weekly improvements and let word-of-mouth in a tight community do the marketing. Built 100% with Claude Code and OpenAI Codex. Bootstrapped, Hong Kong team of 2-5.",
+    "builder": "ChunXiang Zhao",
+    "timeToBuild": "founded Sep 2025"
+  },
+  {
     "slug": "brawler",
     "name": "Brawler",
     "built": "An AI boxing coach app for iPhone that analyses shadowboxing, bag work and sparring footage, scores technique, and builds personalized training plans.",
