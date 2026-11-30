@@ -268,5 +268,35 @@
     "steal": "Built as internal tool for founder's own portfolio of sites, then productized. Uses Cursor for production code and Lovable for landing pages. Growth via founder's large X audience and building in public. Part of a multi-product portfolio.",
     "builder": "John Rush",
     "timeToBuild": "founded Sep 2023"
+  },
+  {
+    "slug": "skillry",
+    "name": "Skillry",
+    "built": "Curated library of visual Agent Skills for Claude Code, Codex, Cursor and other AI agents: preview real outputs for skills that create websites, slides, images and videos, then install via website or CLI with one prompt.",
+    "results": "Verified $6,362 MRR from 452 active subscriptions, $11,828 last 30 days and $25,599 all-time, Stripe-verified (TrustMRR, updated Nov 30, 2026).",
+    "tools": ["claude-code", "cursor", "codex"],
+    "category": "creator-tools",
+    "date": "2026-11-30",
+    "sourceUrl": "https://trustmrr.com/startup/skillry",
+    "sourceName": "TrustMRR",
+    "productUrl": "https://skillry.dev",
+    "steal": "Solo founder packages reusable visual workflows as installable Skills so agents produce non-generic designs. Free tier for distribution, Premium $9.99/mo. Growth via founder's X audience (66k+) and free skills that showcase output quality. Skills designed and tested in-house.",
+    "builder": "Yihui",
+    "timeToBuild": "founded Aug 2026, solo"
+  },
+  {
+    "slug": "frontrun",
+    "name": "Frontrun",
+    "built": "Deal-sourcing platform that tracks X follow graphs of 1,000+ VCs to flag startups weeks or months before funding rounds are announced. Includes REST API, MCP server for AI agents and daily signal reports.",
+    "results": "Verified $12,246 MRR from 113 active subscriptions, $11,894 last 30 days and $49,052 all-time, Stripe-verified (TrustMRR, updated Nov 30, 2026).",
+    "tools": ["claude-code"],
+    "category": "b2b-saas",
+    "date": "2026-11-30",
+    "sourceUrl": "https://trustmrr.com/startup/frontrun",
+    "sourceName": "TrustMRR",
+    "productUrl": "https://frontrun.vc",
+    "steal": "Built with Claude Code. Sells signal from investor follow graphs to VCs and angels. Pricing $49/$99/mo. MCP lets Claude Code/Cursor agents query live deal flow. Growth primarily via X and building in public. Solo founder.",
+    "builder": "JG",
+    "timeToBuild": "founded Feb 2026"
   }
 ]
