@@ -1,1 +1,38 @@
-PLACEHOLDER
+[
+  {
+    "slug": "postiz",
+    "name": "Postiz",
+    "built": "Open-source agentic social media scheduler: AI agents (Claude, Cursor, ChatGPT, etc.) plan, generate and schedule posts to 30+ networks via MCP server, CLI and skill, with human approval in a visual calendar. Self-hostable (AGPL) or hosted cloud.",
+    "results": "Verified $541,073 MRR from 15,838 active subscriptions, $594,709 last 30 days and $2,447,077 all-time, Stripe-verified (TrustMRR, updated Dec 12, 2026). Top AI business by verified revenue.",
+    "tools": [
+      "claude",
+      "cursor",
+      "claude-code"
+    ],
+    "category": "creator-tools",
+    "date": "2026-12-12",
+    "sourceUrl": "https://trustmrr.com/startup/postiz",
+    "sourceName": "TrustMRR",
+    "productUrl": "https://postiz.com",
+    "steal": "Open-source core + hosted cloud. Pivoted hard into agentic scheduling with MCP/CLI so AI agents drive the product. Solo founder, bootstrapped. Growth via content system, AI directories (ChatGPT/Claude apps), and self-hoster proxy. Exploded from ~$20k to $500k+ MRR after the agent pivot.",
+    "builder": "Nevo David",
+    "timeToBuild": "founded Jul 2024, solo; agent pivot 2026"
+  },
+  {
+    "slug": "geosports",
+    "name": "GeoSports",
+    "built": "Daily web-based sports geography guessing game: 5 questions per day, click the globe to guess the location from sports-related clues. Includes spin-offs like GeoHistory and GeoFooty.",
+    "results": "Self-reported ~$40,000/month (mostly programmatic ads ~$30-35k + ~1,800 Pro subscribers) within 3 months of launch, ~700k monthly active users and 53% organic share rate (Starter Story interview Sep 27, 2026; Stripe and ad dashboards shown).",
+    "tools": [
+      "claude"
+    ],
+    "category": "games",
+    "date": "2026-09-27",
+    "sourceUrl": "https://www.starterstory.com/stories/i-built-this-website-in-8-hours-with-claude-now-it-makes-40k-month",
+    "sourceName": "Starter Story",
+    "productUrl": "https://geosports.app/",
+    "steal": "Non-technical founder built the first playable version in about 8 hours with Claude over a weekend. Zero marketing spend. Growth driven by a designed-in 53% share rate and word-of-mouth (own audience only ~2% of traffic). Hybrid monetization of ads plus low-price Pro.",
+    "builder": "Frank Michael Smith",
+    "timeToBuild": "~8 hours with Claude"
+  }
+]
