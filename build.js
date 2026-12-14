@@ -31,7 +31,7 @@ const HOME_DESC='Real micro-SaaS and apps built with Lovable, Bolt, Cursor, v0, 
 const publisher={'@type':'Organization',name:NAME,url:SITE,logo:{'@type':'ImageObject',url:`${SITE}/og.png`}};
 const orgLd={'@context':'https://schema.org','@type':'Organization',name:NAME,url:SITE,logo:`${SITE}/og.png`,email:'mrrwithai@gmail.com',sameAs:[CFG.repo]};
 const siteLd={'@context':'https://schema.org','@type':'WebSite',name:NAME,url:SITE,description:HOME_DESC,publisher:{'@type':'Organization',name:NAME,url:SITE}};
-const homeList={'@context':'https://schema.org','@type':'ItemList',itemListElement:cases.map((c,i)=>({'@type':'ListItem',position:i+1,url:`${SITE}/cases/${c.slug}/`,name:c.name}))};
+const homeList={'@context':'https://schema.org','@type':'ItemList',itemListElement:cases.map((c,i)=>({'@type':'ListItem',position:i+1,item:{'@type':'Thing',name:c.name,url:`${SITE}/cases/${c.slug}/`}}))};
 // home
 write('/',page('/',{desc:HOME_DESC,ld:[orgLd,siteLd,homeList],body:
 `<section class="hero"><h1>Real products shipped with AI.</h1><p>A curated directory of micro-SaaS and apps built with Lovable, Bolt, Cursor, Claude, Replit and friends — with <strong>sourced</strong> revenue numbers and the prompt or workflow you can steal.</p></section>
@@ -51,7 +51,7 @@ ${c.productUrl?`<dt>Product</dt><dd><a href="${esc(c.productUrl)}" rel="noopener
 // taxonomy
 function tax(base,map,key,label){write(`/${base}/`,page(`/${base}/`,{title:label,desc:`Browse AI-built products by ${label.toLowerCase()}.`,body:`<h1>${label}</h1><ul class="list">${Object.entries(map).map(([s,n])=>{const k=cases.filter(c=>key(c).includes(s)).length;return k?`<li><a href="/${base}/${s}/">${esc(n)}</a> (${k})</li>`:''}).join('')}</ul>`}));
 for(const [s,n] of Object.entries(map)){const list=cases.filter(c=>key(c).includes(s));if(!list.length)continue;
-write(`/${base}/${s}/`,page(`/${base}/${s}/`,{title:base==='tools'?`Products built with ${n}`:`${n} built with AI`,desc:`Real ${base==='tools'?'products built with '+n:n.toLowerCase()+' built with AI tools'}, with sourced revenue numbers.`,ld:[{'@context':'https://schema.org','@type':'ItemList',itemListElement:list.map((c,i)=>({'@type':'ListItem',position:i+1,url:`${SITE}/cases/${c.slug}/`,name:c.name}))}],body:`<h1>${base==='tools'?'Built with '+esc(n):esc(n)}</h1><div class="grid">${list.map(card).join('')}</div>`}));}}
+write(`/${base}/${s}/`,page(`/${base}/${s}/`,{title:base==='tools'?`Products built with ${n}`:`${n} built with AI`,desc:`Real ${base==='tools'?'products built with '+n:n.toLowerCase()+' built with AI tools'}, with sourced revenue numbers.`,ld:[{'@context':'https://schema.org','@type':'ItemList',itemListElement:list.map((c,i)=>({'@type':'ListItem',position:i+1,item:{'@type':'Thing',name:c.name,url:`${SITE}/cases/${c.slug}/`}}))}],body:`<h1>${base==='tools'?'Built with '+esc(n):esc(n)}</h1><div class="grid">${list.map(card).join('')}</div>`}));}}
 tax('category',cats,c=>[c.category],'Categories');tax('tools',tools,c=>c.tools,'Tools');
 // submit
 const issueUrl=`${CFG.repo}/issues/new?template=submit-case.yml`;
