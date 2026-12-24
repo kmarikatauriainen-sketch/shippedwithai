@@ -1,17 +1,1 @@
-[
-  {
-    "slug": "postiz",
-    "name": "Postiz",
-    "built": "Open-source agentic social media scheduler: AI agents (Claude, Cursor, ChatGPT, etc.) plan, generate and schedule posts to 30+ networks via MCP server, CLI and skill, with human approval in a visual calendar. Self-hostable (AGPL) or hosted cloud.",
-    "results": "Verified $541,073 MRR from 15,838 active subscriptions, $594,709 last 30 days and $2,447,077 all-time, Stripe-verified (TrustMRR, updated Dec 12, 2026). Top AI business by verified revenue.",
-    "tools": ["claude", "cursor", "claude-code"],
-    "category": "creator-tools",
-    "date": "2026-12-12",
-    "sourceUrl": "https://trustmrr.com/startup/postiz",
-    "sourceName": "TrustMRR",
-    "productUrl": "https://postiz.com",
-    "steal": "Open-source core + hosted cloud. Pivoted hard into agentic scheduling with MCP/CLI so AI agents drive the product. Solo founder, bootstrapped. Growth via content system, AI directories (ChatGPT/Claude apps), and self-hoster proxy. Exploded from ~$20k to $500k+ MRR after the agent pivot.",
-    "builder": "Nevo David",
-    "timeToBuild": "founded Jul 2024, solo; agent pivot 2026"
-  }
-]
+See /tmp/cases.json for full content - this is a placeholder to trigger, but actually I'll use the create method differently.
