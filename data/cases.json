@@ -1,1 +1,30 @@
-See /tmp/cases.json for full content - this is a placeholder to trigger, but actually I'll use the create method differently.
+[
+  {
+    "name": "Kolbo.AI",
+    "slug": "kolbo-ai",
+    "built": "All-in-one AI creative workspace bundling 100+ models for images, video, music, voice and chat, with Visual DNA for character and brand consistency.",
+    "results": "Stripe-verified $59,290 MRR from 901 active subscriptions, $118,312 last 30 days and $598,983 all-time (TrustMRR, updated Dec 27, 2026).",
+    "tools": ["lovable", "cursor", "claude-code"],
+    "category": "creator-tools",
+    "sourceUrl": "https://trustmrr.com/startup/kolbo-ai",
+    "steal": "Non-technical founder built ~80% of the platform with Lovable, then iterated solo with Cursor and Claude Code. Growth driven by organic tutorial content rather than paid ads.",
+    "date": "2026-12-27",
+    "productUrl": "https://kolbo.ai",
+    "builder": "Zohar Vanunu",
+    "timeToBuild": "started Jan 2025; rapid iteration with AI tools"
+  },
+  {
+    "name": "Post Bridge",
+    "slug": "post-bridge",
+    "built": "Social media scheduler that publishes one post or video to multiple platforms (Instagram, TikTok, YouTube, X, LinkedIn and more) from a single dashboard.",
+    "results": "Stripe-verified $50,700 MRR from 1,577 active subscriptions, $53,356 last 30 days and $659,300 all-time (TrustMRR, updated Dec 27, 2026).",
+    "tools": ["cursor"],
+    "category": "creator-tools",
+    "sourceUrl": "https://trustmrr.com/startup/post-bridge",
+    "steal": "Built first as a personal tool with Cursor to solve his own cross-posting pain. Grew via build-in-public on X and organic content; high margins as a solo founder.",
+    "date": "2026-12-27",
+    "productUrl": "https://www.post-bridge.com",
+    "builder": "Jack Friks",
+    "timeToBuild": "launched Sep 2024; continued solo with AI coding tools"
+  }
+]
