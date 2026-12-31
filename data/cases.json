@@ -26,5 +26,33 @@
     "productUrl": "https://www.post-bridge.com",
     "builder": "Jack Friks",
     "timeToBuild": "launched Sep 2024; continued solo with AI coding tools"
+  },
+  {
+    "name": "Stateshift",
+    "slug": "stateshift",
+    "built": "iOS anxiety-relief app with a 15-day program of short guided breathwork, body practices and nervous-system retraining lessons.",
+    "results": "RevenueCat-verified $9,743 MRR from 1,365 active subscriptions, ~$20,200 last 30 days and $147,741 all-time (TrustMRR, updated Dec 30, 2026).",
+    "tools": ["claude-code", "codex"],
+    "category": "health",
+    "sourceUrl": "https://trustmrr.com/startup/stateshift-mobile",
+    "steal": "Non-coder founder rebuilt the entire app himself with Claude Code and Codex in a couple of weeks after the original developer left. Relies mainly on a $200/mo Claude plan; grew via TikTok creator partnerships after his own audience.",
+    "date": "2026-12-31",
+    "productUrl": "https://apps.apple.com/us/app/stateshift-overcome-anxiety/id6639612800",
+    "builder": "Jonny Miller",
+    "timeToBuild": "rebuilt in weeks with AI tools in 2026"
+  },
+  {
+    "name": "AbMaxx",
+    "slug": "abmaxx",
+    "built": "AI fitness iOS app that analyzes a photo of the user's abs and generates a personalized core workout plan with progress tracking.",
+    "results": "RevenueCat-verified $32,259 MRR from 9,052 active subscriptions and $306,797 all-time (TrustMRR, updated Dec 31, 2026).",
+    "tools": ["lovable"],
+    "category": "health",
+    "sourceUrl": "https://trustmrr.com/startup/abmaxx",
+    "steal": "18-year-old non-coder first prototyped the app in Lovable over two months, then rebuilt for launch. Free photo-scan hook drives paid subscriptions; growth via Instagram, TikTok and Meta ads.",
+    "date": "2026-12-31",
+    "productUrl": "https://apps.apple.com/app/id6757769125",
+    "builder": "Lino Leighton",
+    "timeToBuild": "prototyped in Lovable; launched around March 2026"
   }
 ]
